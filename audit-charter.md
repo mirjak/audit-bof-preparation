@@ -24,7 +24,7 @@ Auditing must therefore capture authorization as a time-evolving state and corre
 Additionally, agent behavior may be non-deterministic and not fully predefined, requiring auditing mechanisms to capture execution context and structure as they emerge. 
 Auditing must also distinguish between user, agent, and service identities, and ensure audit data can be selectively disclosed such that it remains interpretable across systems without shared assumptions.
 
-Further, audit information, and its integrity, must be verifiable by a party that trusts neither the agent nor its operator. That property is what separates audit records from most existing log mechanisms.
+Further, audit information, and its integrity, must be verifiable, for the retention period of the record, by a party that trusts neither the agent nor its operator. Verifiability over the retention period includes a way to renew or add integrity protection for an existing record without changing its content. That property is what separates audit records from most existing log mechanisms.
 
 ## Scope and Goals
 
@@ -37,6 +37,7 @@ These mechanisms will include a reference architecture, the necessary data repre
 * Specify records format for capturing delegation chains, authorization state over time, and identity transitions
 * Enabling consistent interpretation and correlation of audit data across domains and across long-running or distributed workflows while preserving user privacy or other sensitive data by extending or adapting existing communication protocols
 * Specify mechanisms and protocols to collect, aggregate, verify, and transparently log records, potentially by a third-party, independent auditor
+* Enabling a verifier to tell, for each statement an action relied on, whether it was checked against a named source or taken as given
 
 The working group will compose existing building blocks for identity (WIMSE), attestation (RATS), authorization (OAuth family), transparency logging (SCITT), context propagation (W3C Trace Context or other context identifiers), and privacy-protecting profiles of conversation containers (vCon).
 The WG will focus on defining the interfaces to and profiles of the auditing components, as well as the additional protocol elements, data models, and best practices needed to integrate them coherently for the agent auditing case.
@@ -61,7 +62,7 @@ The AUDIT work is proposed to be is focused on collection and correlation or rec
 The audit work provide provide a way to communicate requirements on what is needed but when and how exactly the record is created and but which entity is out of scope.
 
 * **Requirements on the auditing system itself**: 
-While it might be useful to enable a way to communicate requirements of an auditing system on the content and format of records, the actual needs of different auditing use cases vary widely and do not need to be standardized.
+While it might be useful to enable a way to communicate requirements of an auditing system on the content and format of records, the actual needs of different auditing use cases vary widely and do not need to be standardized. Recording whether a statement an action relied on was checked, and against which source, is a property of the record and is not excluded here; how content is checked remains out of scope.
 
 * **Session or context management**: 
 While records could also be collected in-band with the agent communication, records are created independently of the session state and therefore any work on session or context management is expected to happen in the agentproto working group.
