@@ -45,7 +45,7 @@ The working group will not define auditing policies or compliance frameworks, bu
 Further, while the entities of a complex agent or workload system need to be identifiable, this group will not work on new identity primitives but rely on work in other groups or fora.
 
 The working group will treat privacy, confidentiality, selective disclosure and retention constraints as core design considerations.
-Mechanisms defined by the working group are expected to support auditability without requiring indiscriminate disclosure of prompts, user content, personal data, or unrelated execution context.
+Mechanisms defined by the working group are expected to support auditability without requiring indiscriminate disclosure of prompts, user content, personal data, or unrelated execution context. In particular, an identifier scoped to one interaction is not expected to allow, on its own, separate interactions of the same user or agent to be linked; such linking relies on identity and delegation information subject to the same disclosure constraints.
 
 ## Out-Of-Scope
 
