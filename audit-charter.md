@@ -41,6 +41,10 @@ These mechanisms will include a reference architecture, the necessary data repre
 The working group will compose existing building blocks for identity (WIMSE), attestation (RATS), authorization (OAuth family), transparency logging (SCITT), context propagation (W3C Trace Context or other context identifiers), and privacy-protecting profiles of conversation containers (vCon).
 The WG will focus on defining the interfaces to and profiles of the auditing components, as well as the additional protocol elements, data models, and best practices needed to integrate them coherently for the agent auditing case.
 
+Auditing should distinguish changes to authorization from their application across participating domains and correlate them with the acceptance and outcome of actions.
+Audit information should allow a reviewer to assess the evidence and assumptions relevant to ordering these events and preserve uncertainty where their order cannot be established.
+The audit evidence should support identifying the event or events against which authorization is assessed, without prescribing which event an application must use.
+
 The working group will not define auditing policies or compliance frameworks, but instead provide the technical building blocks needed to support them.
 Further, while the entities of a complex agent or workload system need to be identifiable, this group will not work on new identity primitives but rely on work in other groups or fora.
 
