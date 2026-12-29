@@ -44,6 +44,10 @@ The WG will focus on defining the interfaces to and profiles of the auditing com
 The working group will not define auditing policies or compliance frameworks, but instead provide the technical building blocks needed to support them.
 Further, while the entities of a complex agent or workload system need to be identifiable, this group will not work on new identity primitives but rely on work in other groups or fora.
 
+Audit information may include the record of a check on an agent's output made by a party other than the agent and its operator, before a person or agent acts on that output.
+Such a record states who checked, what was checked and what was not, and it goes to the party who acts; the checker is not a collector.
+Evaluating the correctness of agent output remains out of scope.
+
 The working group will treat privacy, confidentiality, selective disclosure and retention constraints as core design considerations.
 Mechanisms defined by the working group are expected to support auditability without requiring indiscriminate disclosure of prompts, user content, personal data, or unrelated execution context.
 
