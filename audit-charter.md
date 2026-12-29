@@ -47,6 +47,8 @@ Further, while the entities of a complex agent or workload system need to be ide
 The working group will treat privacy, confidentiality, selective disclosure and retention constraints as core design considerations.
 Mechanisms defined by the working group are expected to support auditability without requiring indiscriminate disclosure of prompts, user content, personal data, or unrelated execution context.
 
+It should be possible to check that audit records are intact and that none have been removed without access to their content, and removing content to meet a retention or erasure obligation should not make that check impossible.
+
 ## Out-Of-Scope
 
 * **Auditing of model training**: 
