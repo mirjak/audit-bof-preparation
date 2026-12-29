@@ -76,7 +76,7 @@ The AUDIT working group is expected to produce:
 1. **Architecture for Autonomous Agent Auditing**
 An Informational RFC describing roles, trust relationships, and data flows for interoperable auditing, including the relationship between inter-domain audit entities and signals.
 The document will also provide guidance for secure, interoperable, and privacy-aware auditing across different deployment models and trust domains.
-This document might also identify needed protocol extensions and describe verification processes and requirements, including their limitations.
+This document might also identify needed protocol extensions and describe verification processes and requirements, including their limitations and verification after the keys that signed a record have expired, been rotated or been revoked.
 This may include e.g. the need for profiling SCITT or describing how to register an audit record with a SCITT Transparency Service.
 
 2. **Audit Data Models and Semantics**
