@@ -35,6 +35,8 @@ These mechanisms will include a reference architecture, the necessary data repre
 
 * Enabling attribution of actions to a specific user, agent instance, or delegation context by extending or adapting existing identity and authorization mechanisms
 * Specify records format for capturing delegation chains, authorization state over time, and identity transitions
+* Enabling an audit to establish whose personal data an action accessed, and for what declared purpose, without disclosing other people's data
+* Enabling the user or organization on whose behalf an agent acted to obtain the records of actions taken under their delegation, in a form they can keep and later hand to another party for verification, without depending on the continued cooperation of the agent's operator
 * Enabling consistent interpretation and correlation of audit data across domains and across long-running or distributed workflows while preserving user privacy or other sensitive data by extending or adapting existing communication protocols
 * Specify mechanisms and protocols to collect, aggregate, verify, and transparently log records, potentially by a third-party, independent auditor
 
